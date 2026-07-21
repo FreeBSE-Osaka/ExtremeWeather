@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "com.esri.arcgis-maps-sdk": "file:arcgis-maps-sdk-unity-2.3.0.tgz",
+    "com.unity.modules.androidjni": "1.0.0",
+    "com.unity.modules.imageconversion": "1.0.0",
+    "com.unity.modules.unitywebrequest": "1.0.0",
+    "com.unity.render-pipelines.universal": "17.3.0"
+  }
+}

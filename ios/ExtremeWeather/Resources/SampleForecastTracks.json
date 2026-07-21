@@ -1,0 +1,65 @@
+{
+  "stormId": "wpac-07w-mekkhala",
+  "generatedAt": "2026-07-02T00:00:00Z",
+  "tracks": [
+    {
+      "id": "jtwc-official-sample",
+      "name": "JTWC公式",
+      "family": "official",
+      "source": "内蔵JSON",
+      "runLabel": "JSON sample",
+      "updatedAt": "2026-07-02T00:00:00Z",
+      "points": [
+        { "label": "現在", "latitude": 18.9, "longitude": 125.2 },
+        { "label": "+24h", "latitude": 21.0, "longitude": 125.0 },
+        { "label": "+48h", "latitude": 24.0, "longitude": 126.4 },
+        { "label": "+72h", "latitude": 28.0, "longitude": 130.0 },
+        { "label": "+96h", "latitude": 33.0, "longitude": 138.0 }
+      ]
+    },
+    {
+      "id": "gfs-sample",
+      "name": "GFS",
+      "family": "gfs",
+      "source": "内蔵JSON",
+      "runLabel": "JSON sample",
+      "updatedAt": "2026-07-02T00:00:00Z",
+      "points": [
+        { "label": "現在", "latitude": 18.8, "longitude": 125.1 },
+        { "label": "+24h", "latitude": 20.5, "longitude": 124.6 },
+        { "label": "+48h", "latitude": 23.0, "longitude": 126.0 },
+        { "label": "+72h", "latitude": 29.0, "longitude": 133.0 },
+        { "label": "+96h", "latitude": 35.0, "longitude": 145.0 }
+      ]
+    },
+    {
+      "id": "ecmwf-ifs-sample",
+      "name": "ECMWF IFS",
+      "family": "ecmwf",
+      "source": "内蔵JSON",
+      "runLabel": "JSON sample",
+      "updatedAt": "2026-07-02T00:00:00Z",
+      "points": [
+        { "label": "現在", "latitude": 18.9, "longitude": 125.0 },
+        { "label": "+24h", "latitude": 20.8, "longitude": 125.4 },
+        { "label": "+48h", "latitude": 23.6, "longitude": 128.0 },
+        { "label": "+72h", "latitude": 27.5, "longitude": 134.0 },
+        { "label": "+96h", "latitude": 31.0, "longitude": 142.0 }
+      ]
+    },
+    {
+      "id": "jma-gsm-sample",
+      "name": "JMA GSM",
+      "family": "jma",
+      "source": "内蔵JSON",
+      "runLabel": "JSON sample",
+      "updatedAt": "2026-07-02T00:00:00Z",
+      "points": [
+        { "label": "現在", "latitude": 18.9, "longitude": 125.2 },
+        { "label": "+24h", "latitude": 20.4, "longitude": 124.9 },
+        { "label": "+48h", "latitude": 22.8, "longitude": 126.2 },
+        { "label": "+72h", "latitude": 26.0, "longitude": 130.5 }
+      ]
+    }
+  ]
+}

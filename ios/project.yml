@@ -1,0 +1,61 @@
+name: ExtremeWeather
+options:
+  bundleIdPrefix: com.freebse
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    DEVELOPMENT_TEAM: 4RVAYB6R59
+packages:
+  ArcGIS:
+    url: https://github.com/Esri/arcgis-maps-sdk-swift
+    exactVersion: 200.8.2
+projectReferences:
+  UnityProject:
+    path: ../UnityWeatherPoC/Build/iOSSimulatorRecording/Unity-iPhone.xcodeproj
+targets:
+  ExtremeWeather:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: ExtremeWeather
+    dependencies:
+      - package: ArcGIS
+      - target: UnityProject/UnityFramework
+        embed: true
+      - framework: ../UnityWeatherPoC/Build/iOSSimulatorRecording/Frameworks/com.esri.arcgis-maps-sdk/Binaries/iOS/Runtimecore.xcframework
+        embed: true
+    info:
+      path: ExtremeWeather/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: ExtremeWeather
+        NSLocationWhenInUseUsageDescription: 現在地周辺の雨雲表示、10分先の豪雨接近推定、3D気象の遊覧開始位置に使用します。
+        NSMotionUsageDescription: 内蔵気圧計で気圧変化と相対高度をセルフ観測するために使用します。
+        NSMicrophoneUsageDescription: 風切り音から校正可能な風速参考値を算出するために使用します。音声は保存・送信しません。
+        BGTaskSchedulerPermittedIdentifiers:
+          - com.freebse.ExtremeWeather.monitoring-refresh
+        UIBackgroundModes:
+          - fetch
+          - audio
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.freebse.ExtremeWeather
+        SWIFT_OBJC_BRIDGING_HEADER: ExtremeWeather/ExtremeWeather-Bridging-Header.h
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: 0.1.0
+        OTHER_LDFLAGS: $(inherited) -ObjC
+        "ARCHS[sdk=iphonesimulator*]": x86_64
+        "EXCLUDED_ARCHS[sdk=iphonesimulator*]": arm64
+schemes:
+  ExtremeWeather:
+    build:
+      targets:
+        ExtremeWeather: all
+    run:
+      config: Debug

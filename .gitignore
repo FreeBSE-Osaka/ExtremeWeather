@@ -1,0 +1,33 @@
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+
+# Unity generated state and exports
+UnityWeatherPoC/Library/
+UnityWeatherPoC/Logs/
+UnityWeatherPoC/Temp/
+UnityWeatherPoC/Obj/
+UnityWeatherPoC/Build/
+UnityWeatherPoC/Builds/
+UnityWeatherPoC/UserSettings/
+
+# ArcGIS Maps SDK for Unity is downloaded separately from Esri
+UnityWeatherPoC/Packages/arcgis-maps-sdk-unity-*.tgz
+
+# Local credentials and configuration
+.env
+.env.*
+*.p12
+*.mobileprovision
+*.pem
+*.key
+github.txt
+
+# Third-party historical reference used only during private demo production
+UnityWeatherPoC/Assets/Reference/BuildWeekStormReference.jpg
+UnityWeatherPoC/Assets/Reference/BuildWeekStormReference.jpg.meta

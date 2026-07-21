@@ -1,0 +1,1009 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		075F16E5CA2AED68B97AB149 /* AppView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0843F086D399660B0AE139C1 /* AppView.swift */; };
+		0BB435255F479EFC5E771F66 /* TyphoonScenarioOutlookService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 839F99B655A6E093E70DCD34 /* TyphoonScenarioOutlookService.swift */; };
+		0BEF2348961B746378C79CAF /* StormMonitoringMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E843CE45C865CDF79270C1F /* StormMonitoringMapView.swift */; };
+		0C46AF175F6C37DCB2DB32D5 /* WindParticleMetalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC98F7676BF953A1ACD91996 /* WindParticleMetalView.swift */; };
+		0C6615D108BA76227920B4A8 /* SampleForecastTracks.json in Resources */ = {isa = PBXBuildFile; fileRef = A73EE7857F48E9E3AC5B6E4B /* SampleForecastTracks.json */; };
+		1023A9EA4685E4322A3D5DAD /* StormMonitoringItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9254D7483B86FDF61CB1EE25 /* StormMonitoringItem.swift */; };
+		1292AA83711C9AF276F9A7FF /* TyphoonScenarioOutlook.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0654B91A97F28F312A0CFF /* TyphoonScenarioOutlook.swift */; };
+		14F383ABE322916EB61C3164 /* StormDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93E0793AC5D06C66B1B2E983 /* StormDetailView.swift */; };
+		163651237D35DE9A16F6C9EE /* Regional3DSynopticOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 062B6F8A5500E15161E9AC87 /* Regional3DSynopticOverlay.swift */; };
+		1CDD0249078199FD981E4273 /* Regional3DMetalVolumeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAA4559C419E1B14A192B35B /* Regional3DMetalVolumeView.swift */; };
+		1D11761BCDCAD7B96901A91E /* UnityFramework.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 35CF746D44098C217CDBDD65 /* UnityFramework.framework */; };
+		1FF2196F1EFD4AC748413FB6 /* ExtremeWeatherNotificationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CD4DD1A473DE628FB0548B2 /* ExtremeWeatherNotificationEngine.swift */; };
+		20F75CA85B224398015BF237 /* WeatherDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 968E87ADC75D40261D533F63 /* WeatherDataSource.swift */; };
+		2189F7B4F34B8368876B8B84 /* TyphoonReliefMetalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FBB4C5B67611C317CC5E90F /* TyphoonReliefMetalView.swift */; };
+		26E8B05528CCD87E51A24012 /* Typhoon3DReferenceSpiralBands.png in Resources */ = {isa = PBXBuildFile; fileRef = 0C3E3DB8DC4109C4E2507DA7 /* Typhoon3DReferenceSpiralBands.png */; };
+		27EE83D08EEE5043FC00C7A8 /* SatelliteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CD048B46820061DCF3905D2 /* SatelliteView.swift */; };
+		2B1290BF5C512521C6C39B4C /* Regional3DWeatherDemoScenarios.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA97B446354580CD22FF9DF2 /* Regional3DWeatherDemoScenarios.swift */; };
+		2D22A1F213BE02BF983F41D8 /* AIFSOpenDataCloudService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E7B4045CA19AC68071FD44 /* AIFSOpenDataCloudService.swift */; };
+		3698D79DEE3F48C13AB05232 /* NOMADSGFSWindRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA73FE966463AC4CE35FEFA0 /* NOMADSGFSWindRequest.swift */; };
+		369E256566A995C53D32AD84 /* CCSDSDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1448DC03DE7EAF168113466 /* CCSDSDecoder.swift */; };
+		456C72613320EC4458013A68 /* ModelMapsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F1F685CDB1CC9A5F04B73A4 /* ModelMapsView.swift */; };
+		471BA4D2228839F08FB8F366 /* Regional3DAnalysisSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAA4D5EE53CB8C15EDF443E8 /* Regional3DAnalysisSheets.swift */; };
+		4AAC6EECB0062CB937886876 /* MonitoringLocationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4727CB1DF0AEA1FCDDC50216 /* MonitoringLocationStore.swift */; };
+		544945B25A3B6A8A6373BED0 /* Typhoon3DReferenceEyewall.png in Resources */ = {isa = PBXBuildFile; fileRef = A3777DB779E2754937281870 /* Typhoon3DReferenceEyewall.png */; };
+		56CC315D6782CBB479DD7CA0 /* TyphoonAnalysisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E476E65463435100C7712BA /* TyphoonAnalysisView.swift */; };
+		57360639E99F974B4ECFC623 /* ForecastSlideVideoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AF43C35466650BEFDA9F713 /* ForecastSlideVideoService.swift */; };
+		5791B8184243A5A2816A0C1B /* Runtimecore.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 021BB06C788AD686827B0F25 /* Runtimecore.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		5B09D2279629BE2620D10E1D /* TropicalGenesisAssessmentService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C01E3E4837316C353EF44171 /* TropicalGenesisAssessmentService.swift */; };
+		5B8103F9E616E6795AE21BEC /* Regional3DRealityKitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D94CEE7EF22862D5C4DC3BF /* Regional3DRealityKitView.swift */; };
+		5E082645DF84482DDE93084D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1C8862704690562EF4582B24 /* Assets.xcassets */; };
+		5FCECD57B9711F89E09D7BEF /* ECMWFOpenDataCloudService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2514EFA4C943B847B03A64A8 /* ECMWFOpenDataCloudService.swift */; };
+		65A8139AFBDB13BBEA84AB07 /* StormSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B7D28137AC244442700BC6F /* StormSummary.swift */; };
+		6AC9A103B0FA1366AAD7EB46 /* NCEPModelTrackClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = C15986672CDE2AD688417AE1 /* NCEPModelTrackClient.swift */; };
+		6BFB5891FC8B2A4214639692 /* LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 9C49EB3103E96C00686DCB0B /* LICENSE.txt */; };
+		6D538D702A220DD8A37B29B7 /* XBandRadarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD65BA478542E9DF31058B59 /* XBandRadarView.swift */; };
+		6D7028EF05EE9AE198B9F3A2 /* ForecastTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 557B290FB252C503F420A544 /* ForecastTrack.swift */; };
+		6FB022B7F7FD749A30004EE2 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCB5B86251A1ACCFF8C4F15A /* HomeView.swift */; };
+		718ACCC72E45545DB40C14F5 /* JMAClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 921DF7BBEB825468C3490677 /* JMAClient.swift */; };
+		78C6AFF26BB8262FA2A5CC6E /* NOMADSGFSCloudService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1123AA7D55AA934B608A7782 /* NOMADSGFSCloudService.swift */; };
+		7909500841DF2BBE5F2194D0 /* Typhoon3DReferenceCloud.png in Resources */ = {isa = PBXBuildFile; fileRef = D1C07C2BF579BA5F28C6CE28 /* Typhoon3DReferenceCloud.png */; };
+		79718D7BA791214136C2AAC5 /* Typhoon3DReferenceShaded.png in Resources */ = {isa = PBXBuildFile; fileRef = F41467E6878CAF60AD546B38 /* Typhoon3DReferenceShaded.png */; };
+		7978BCD576F999F79F49E18F /* ForecastTrackStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A5165933DE217E9635D856 /* ForecastTrackStore.swift */; };
+		7A32DE7DDF988C59F7C44290 /* ForecastTrackEndpointCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC8CB9B7DCDF6490C37F1876 /* ForecastTrackEndpointCatalog.swift */; };
+		7A758CFFD9EDDE3A2CE5BE86 /* SelfObservationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10B7E15B330A30DC795DB6B0 /* SelfObservationStore.swift */; };
+		7D7395C9079EB44299D20AEF /* ArcGIS in Frameworks */ = {isa = PBXBuildFile; productRef = ADC55B49E1F6D0E52803F27E /* ArcGIS */; };
+		7F3B1F45D9AF4352D7760CE4 /* ExtremeWeatherAEC.c in Sources */ = {isa = PBXBuildFile; fileRef = 479FF1D1B7338BE367B6E493 /* ExtremeWeatherAEC.c */; };
+		80805E103B42FAA94E3BC0F3 /* ExtremeWeatherNotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C7775B5212FD843478EFB25 /* ExtremeWeatherNotificationScheduler.swift */; };
+		84E3FD03958E7F906AB47F8F /* StormMonitoringMergeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21653E48180C9AA7DFD74375 /* StormMonitoringMergeService.swift */; };
+		853E01F1945983B864E155BD /* AlertRulesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88BA881437365915DAC20EAA /* AlertRulesView.swift */; };
+		85D6DF8341323E7D5EDDA73F /* Typhoon3DReferenceHeight.png in Resources */ = {isa = PBXBuildFile; fileRef = 5E3D18157198B251E417343A /* Typhoon3DReferenceHeight.png */; };
+		8689ABA7395275446EB183CA /* TyphoonScenarioOutlookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9945CEFFF9E1B569C0EC75E5 /* TyphoonScenarioOutlookView.swift */; };
+		8AA12F957DBFBA76795286F7 /* NOTICE.md in Resources */ = {isa = PBXBuildFile; fileRef = BC23A14A5E1629BDB60B83A7 /* NOTICE.md */; };
+		8D6567D910515781100FEAEB /* QualityReadinessService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C0EC3364F8C100061E53676 /* QualityReadinessService.swift */; };
+		938FFE27F2C8754A6940BC4B /* ProfessionalForecastService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9D1D8A2AB5B80800892C698 /* ProfessionalForecastService.swift */; };
+		949263F71C560C47F97AEC9B /* ForecastSpeechController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6558DB62096BF9A89739232 /* ForecastSpeechController.swift */; };
+		959E69BF5789EA81EABCF05E /* AlertSignal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DDC7D9A1557371C62AC0159 /* AlertSignal.swift */; };
+		962CB4548E5ABC6613969166 /* Regional3DPhase4Support.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DC45A2E03BF461BB98A54F6 /* Regional3DPhase4Support.swift */; };
+		977A13D04C8840979C497F7B /* Regional3DArcGISSceneViewUnavailable.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1D82D9EF95812988E9BB9FB /* Regional3DArcGISSceneViewUnavailable.swift */; };
+		99DA465D12FF09E86B9B87E3 /* Regional3DArcGISSceneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71180B0CE8F92FFC99713D61 /* Regional3DArcGISSceneView.swift */; };
+		9ABA164E204FF061D81B8599 /* StormDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C08FFCA221C898445E662A5 /* StormDetail.swift */; };
+		9B5DFB06F5FAFCF5EA0A6F40 /* Typhoon3DReferenceShield.png in Resources */ = {isa = PBXBuildFile; fileRef = 80B51CE6479CF6F882C9F3BA /* Typhoon3DReferenceShield.png */; };
+		9B8D5A236DA88FB828B3D251 /* ForecastModelTrackClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5391D37F47B973919604612A /* ForecastModelTrackClient.swift */; };
+		A61D28FA6B3D62BF3DBA7BBC /* Typhoon3DReferenceZBufferHighview.png in Resources */ = {isa = PBXBuildFile; fileRef = 6B24090D6E55122D29172441 /* Typhoon3DReferenceZBufferHighview.png */; };
+		A70CD3B1208C764AF3129DA4 /* RegionalDecodedSeriesCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39EFCDA63339C4325D2DB42C /* RegionalDecodedSeriesCache.swift */; };
+		AA55C99873154E4EC5237EF6 /* TyphoonReliefSampleCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C5528E51BEF571F9396DC8 /* TyphoonReliefSampleCache.swift */; };
+		AD964110195505C7F328BC12 /* QualityReadinessView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BD1B88AF864E6BA8AEC0BEF /* QualityReadinessView.swift */; };
+		B57BDD622E0D44CDFBE26409 /* ProfessionalForecastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFE05D2F77DA17C4DCAB6330 /* ProfessionalForecastView.swift */; };
+		BA0D08A266078FE7828564F9 /* QualityReadiness.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E98E6630A5CCCB7EE72E349 /* QualityReadiness.swift */; };
+		BB2B3061DBBF43158A0977EB /* Regional3DWeatherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D239350F99D346033BEA59F1 /* Regional3DWeatherView.swift */; };
+		BC14C0BC6E85B3B9AC9B4902 /* WeatherAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90AB5B0ED43E775CB035ED18 /* WeatherAPIClient.swift */; };
+		BCC701D184C4682B2169201C /* NOMADSGFSWindDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE1B4E0A3305B0B0931DCE30 /* NOMADSGFSWindDecoder.swift */; };
+		BDD6141C9FD23C4BFDEE9108 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DBBBEC49D06DB49172EF9CC /* SettingsView.swift */; };
+		C36FB5BF4613D7F221D983DB /* WindFieldClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0610B2E2C958980CC66E800 /* WindFieldClient.swift */; };
+		C4D15CDBAD45E5EBAA2B791D /* Runtimecore.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 021BB06C788AD686827B0F25 /* Runtimecore.xcframework */; };
+		C5BA82D78831B7D53FF7D833 /* DeviceObservationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68F262317B2018B018EDC8B3 /* DeviceObservationManager.swift */; };
+		CD96CD3141EC384EE490483C /* WindFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD497DFA93CC4765DF5D8E95 /* WindFlowView.swift */; };
+		CD96D54CA6C8403BA01E7E01 /* ColdWaveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ACD8F1FB8A370F11F654857 /* ColdWaveView.swift */; };
+		CF3CEF4DCA8593F0FBC24ABD /* NOMADSGFSWindStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27DF4DC3301E137A9AF19CBD /* NOMADSGFSWindStore.swift */; };
+		D0E00C355D424AB897F305CE /* WeatherDataTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36568229ACB1DF50BDE6C23F /* WeatherDataTransport.swift */; };
+		D2C7D1352C243A8C2F8BDA73 /* Regional3DAppleMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5492E424E87230470E6BB941 /* Regional3DAppleMapView.swift */; };
+		D4A8E6A70FBD3D41B3CBA0F6 /* vector.c in Sources */ = {isa = PBXBuildFile; fileRef = 8A3E09C7ABF10E399B483176 /* vector.c */; };
+		D4E4B9B87F2FA0781DB738BA /* ProfessionalForecast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E1136C5B1454867F6E35DF9 /* ProfessionalForecast.swift */; };
+		DAA364AC0A8975156ECCE5EE /* TyphoonReliefRealityKitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56815FEAB16E391F91B27F5B /* TyphoonReliefRealityKitView.swift */; };
+		DC61B1AC7A432D29916D4A79 /* SelfObservationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B27556DD2D45D731F06B0B01 /* SelfObservationView.swift */; };
+		DFE7AC0D70E4346980C3BF7B /* Regional3DJMAWeatherChartStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78BA8586A7F744382DEDD6C3 /* Regional3DJMAWeatherChartStore.swift */; };
+		E2B21D6B064BECAF90D8BC4E /* ExtremeWeatherApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 949580CB6D59EA4FBB3C34F9 /* ExtremeWeatherApp.swift */; };
+		E4A06F96C623AA857B9087FE /* LocationHazardForecastService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AA92953A99CC7ED7C21E27B /* LocationHazardForecastService.swift */; };
+		E61DF8083B3276E86EF046FD /* TyphoonRelief2DRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4714AB0F4ECCB5C867063116 /* TyphoonRelief2DRenderer.swift */; };
+		E6F4EDF38B1DBA8CB2EEE403 /* JTWCDevelopmentHistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCBE3D5EC2EB170B2095601A /* JTWCDevelopmentHistoryStore.swift */; };
+		E73D83FA226E48F8B8C9618D /* ExtremeWeatherDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EEFE965FCFC1F23C270486E /* ExtremeWeatherDashboardView.swift */; };
+		E941A8C3F1FB069C9588F6C2 /* ExtremeWeatherDashboardService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1567C0D154FA51B085697BF /* ExtremeWeatherDashboardService.swift */; };
+		EAFE2EAA31069794F9C5FDD4 /* UnityFramework.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 35CF746D44098C217CDBDD65 /* UnityFramework.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		ED3A25D5E195C79D9DBED68D /* ExtremeWeatherDashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 971368CAC7CCDCC93CD8ED42 /* ExtremeWeatherDashboard.swift */; };
+		EEAE76DA8E2E5C0806725CC6 /* JTWCClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C402A71DC3F598F55C2D90 /* JTWCClient.swift */; };
+		EEBEFFD12937CC199DF4D5DB /* ModelGuidancePreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6637751E65A43463976534E /* ModelGuidancePreset.swift */; };
+		F1DF0A05492D7722FFE4ED05 /* decode.c in Sources */ = {isa = PBXBuildFile; fileRef = 58FA25884755BB087B7FB85B /* decode.c */; };
+		F54CDE01592E594F71E1AC37 /* OpenAIWeatherAnalysisService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 016B53E06A0DA08EC8C18E2C /* OpenAIWeatherAnalysisService.swift */; };
+		F884A7CADBEC4DDE695CAF07 /* DevicePerformanceProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EFA65782CA86625A62DFEC0 /* DevicePerformanceProfile.swift */; };
+		FBA463CA5FEE6A73B73A16CE /* Regional3DTerrain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587018DF63D60842580B7884 /* Regional3DTerrain.swift */; };
+		FE15F302735802858CDEE10F /* HimawariRegionalObservationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A928A3088C0C9EEB2D26D499 /* HimawariRegionalObservationService.swift */; };
+		FEC8860B3E54884B3596DE79 /* HimawariImageSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD912F1FC6D06921626AF2D8 /* HimawariImageSource.swift */; };
+		FF2B0CE422FC82EF8447FEC3 /* ExtremeWeatherUnityBridge.mm in Sources */ = {isa = PBXBuildFile; fileRef = 35A42D79AF6A5A08F98F0950 /* ExtremeWeatherUnityBridge.mm */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0AF91E4F9AC15F8163B0B0C1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CB3596FBC4EAC65FAB8683D7 /* UnityProject */;
+			proxyType = 2;
+			remoteGlobalIDString = 9D25AB9D213FB47800354C27;
+			remoteInfo = UnityFramework;
+		};
+		2088095452CB62DD2F2D0872 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CB3596FBC4EAC65FAB8683D7 /* UnityProject */;
+			proxyType = 1;
+			remoteGlobalIDString = 9D25AB9C213FB47800354C27;
+			remoteInfo = UnityFramework;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9A4072C4CDF6D0F1F98B50F1 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				EAFE2EAA31069794F9C5FDD4 /* UnityFramework.framework in Embed Frameworks */,
+				5791B8184243A5A2816A0C1B /* Runtimecore.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		016B53E06A0DA08EC8C18E2C /* OpenAIWeatherAnalysisService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIWeatherAnalysisService.swift; sourceTree = "<group>"; };
+		021BB06C788AD686827B0F25 /* Runtimecore.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = Runtimecore.xcframework; path = "../UnityWeatherPoC/Build/iOS/Frameworks/com.esri.arcgis-maps-sdk/Binaries/iOS/Runtimecore.xcframework"; sourceTree = "<group>"; };
+		04A5165933DE217E9635D856 /* ForecastTrackStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastTrackStore.swift; sourceTree = "<group>"; };
+		062B6F8A5500E15161E9AC87 /* Regional3DSynopticOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regional3DSynopticOverlay.swift; sourceTree = "<group>"; };
+		0843F086D399660B0AE139C1 /* AppView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppView.swift; sourceTree = "<group>"; };
+		0AF43C35466650BEFDA9F713 /* ForecastSlideVideoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastSlideVideoService.swift; sourceTree = "<group>"; };
+		0C3E3DB8DC4109C4E2507DA7 /* Typhoon3DReferenceSpiralBands.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Typhoon3DReferenceSpiralBands.png; sourceTree = "<group>"; };
+		0D5905CA001375BFFA2FAC90 /* ExtremeWeatherUnityBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ExtremeWeatherUnityBridge.h; sourceTree = "<group>"; };
+		0E23254E0E417A9B72FCB2A2 /* vector.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = vector.h; sourceTree = "<group>"; };
+		10B7E15B330A30DC795DB6B0 /* SelfObservationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelfObservationStore.swift; sourceTree = "<group>"; };
+		1123AA7D55AA934B608A7782 /* NOMADSGFSCloudService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NOMADSGFSCloudService.swift; sourceTree = "<group>"; };
+		1B7D28137AC244442700BC6F /* StormSummary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StormSummary.swift; sourceTree = "<group>"; };
+		1C0EC3364F8C100061E53676 /* QualityReadinessService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QualityReadinessService.swift; sourceTree = "<group>"; };
+		1C8862704690562EF4582B24 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1D94CEE7EF22862D5C4DC3BF /* Regional3DRealityKitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regional3DRealityKitView.swift; sourceTree = "<group>"; };
+		1DDC7D9A1557371C62AC0159 /* AlertSignal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertSignal.swift; sourceTree = "<group>"; };
+		1EFA65782CA86625A62DFEC0 /* DevicePerformanceProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicePerformanceProfile.swift; sourceTree = "<group>"; };
+		21653E48180C9AA7DFD74375 /* StormMonitoringMergeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StormMonitoringMergeService.swift; sourceTree = "<group>"; };
+		2514EFA4C943B847B03A64A8 /* ECMWFOpenDataCloudService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ECMWFOpenDataCloudService.swift; sourceTree = "<group>"; };
+		27DF4DC3301E137A9AF19CBD /* NOMADSGFSWindStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NOMADSGFSWindStore.swift; sourceTree = "<group>"; };
+		2E843CE45C865CDF79270C1F /* StormMonitoringMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StormMonitoringMapView.swift; sourceTree = "<group>"; };
+		35A42D79AF6A5A08F98F0950 /* ExtremeWeatherUnityBridge.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = ExtremeWeatherUnityBridge.mm; sourceTree = "<group>"; };
+		36568229ACB1DF50BDE6C23F /* WeatherDataTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherDataTransport.swift; sourceTree = "<group>"; };
+		39EFCDA63339C4325D2DB42C /* RegionalDecodedSeriesCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionalDecodedSeriesCache.swift; sourceTree = "<group>"; };
+		3DBBBEC49D06DB49172EF9CC /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		3EEFE965FCFC1F23C270486E /* ExtremeWeatherDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtremeWeatherDashboardView.swift; sourceTree = "<group>"; };
+		4714AB0F4ECCB5C867063116 /* TyphoonRelief2DRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TyphoonRelief2DRenderer.swift; sourceTree = "<group>"; };
+		4727CB1DF0AEA1FCDDC50216 /* MonitoringLocationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitoringLocationStore.swift; sourceTree = "<group>"; };
+		479FF1D1B7338BE367B6E493 /* ExtremeWeatherAEC.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ExtremeWeatherAEC.c; sourceTree = "<group>"; };
+		4C08FFCA221C898445E662A5 /* StormDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StormDetail.swift; sourceTree = "<group>"; };
+		4DF14AFBDD53744C563D15E0 /* config.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = config.h; sourceTree = "<group>"; };
+		4E1136C5B1454867F6E35DF9 /* ProfessionalForecast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfessionalForecast.swift; sourceTree = "<group>"; };
+		4E476E65463435100C7712BA /* TyphoonAnalysisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TyphoonAnalysisView.swift; sourceTree = "<group>"; };
+		5391D37F47B973919604612A /* ForecastModelTrackClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastModelTrackClient.swift; sourceTree = "<group>"; };
+		5492E424E87230470E6BB941 /* Regional3DAppleMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regional3DAppleMapView.swift; sourceTree = "<group>"; };
+		557B290FB252C503F420A544 /* ForecastTrack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastTrack.swift; sourceTree = "<group>"; };
+		56815FEAB16E391F91B27F5B /* TyphoonReliefRealityKitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TyphoonReliefRealityKitView.swift; sourceTree = "<group>"; };
+		587018DF63D60842580B7884 /* Regional3DTerrain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regional3DTerrain.swift; sourceTree = "<group>"; };
+		58FA25884755BB087B7FB85B /* decode.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = decode.c; sourceTree = "<group>"; };
+		5ACD8F1FB8A370F11F654857 /* ColdWaveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColdWaveView.swift; sourceTree = "<group>"; };
+		5BD1B88AF864E6BA8AEC0BEF /* QualityReadinessView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QualityReadinessView.swift; sourceTree = "<group>"; };
+		5E3D18157198B251E417343A /* Typhoon3DReferenceHeight.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Typhoon3DReferenceHeight.png; sourceTree = "<group>"; };
+		5F1F685CDB1CC9A5F04B73A4 /* ModelMapsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelMapsView.swift; sourceTree = "<group>"; };
+		68F262317B2018B018EDC8B3 /* DeviceObservationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceObservationManager.swift; sourceTree = "<group>"; };
+		6B24090D6E55122D29172441 /* Typhoon3DReferenceZBufferHighview.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Typhoon3DReferenceZBufferHighview.png; sourceTree = "<group>"; };
+		6B2AE59B9CAB95DA55E5D62F /* decode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = decode.h; sourceTree = "<group>"; };
+		6C7775B5212FD843478EFB25 /* ExtremeWeatherNotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtremeWeatherNotificationScheduler.swift; sourceTree = "<group>"; };
+		6CD048B46820061DCF3905D2 /* SatelliteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SatelliteView.swift; sourceTree = "<group>"; };
+		71180B0CE8F92FFC99713D61 /* Regional3DArcGISSceneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regional3DArcGISSceneView.swift; sourceTree = "<group>"; };
+		78BA8586A7F744382DEDD6C3 /* Regional3DJMAWeatherChartStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regional3DJMAWeatherChartStore.swift; sourceTree = "<group>"; };
+		7CD4DD1A473DE628FB0548B2 /* ExtremeWeatherNotificationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtremeWeatherNotificationEngine.swift; sourceTree = "<group>"; };
+		7DC45A2E03BF461BB98A54F6 /* Regional3DPhase4Support.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regional3DPhase4Support.swift; sourceTree = "<group>"; };
+		80B51CE6479CF6F882C9F3BA /* Typhoon3DReferenceShield.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Typhoon3DReferenceShield.png; sourceTree = "<group>"; };
+		839F99B655A6E093E70DCD34 /* TyphoonScenarioOutlookService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TyphoonScenarioOutlookService.swift; sourceTree = "<group>"; };
+		88BA881437365915DAC20EAA /* AlertRulesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertRulesView.swift; sourceTree = "<group>"; };
+		8A3E09C7ABF10E399B483176 /* vector.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = vector.c; sourceTree = "<group>"; };
+		8AA92953A99CC7ED7C21E27B /* LocationHazardForecastService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationHazardForecastService.swift; sourceTree = "<group>"; };
+		8DE5F23004B2A71BD63C2CDB /* ExtremeWeather.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ExtremeWeather.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		90AB5B0ED43E775CB035ED18 /* WeatherAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherAPIClient.swift; sourceTree = "<group>"; };
+		921DF7BBEB825468C3490677 /* JMAClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JMAClient.swift; sourceTree = "<group>"; };
+		9254D7483B86FDF61CB1EE25 /* StormMonitoringItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StormMonitoringItem.swift; sourceTree = "<group>"; };
+		930B19BD2931D5AF6FAA4156 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		93E0793AC5D06C66B1B2E983 /* StormDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StormDetailView.swift; sourceTree = "<group>"; };
+		949580CB6D59EA4FBB3C34F9 /* ExtremeWeatherApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtremeWeatherApp.swift; sourceTree = "<group>"; };
+		968E87ADC75D40261D533F63 /* WeatherDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherDataSource.swift; sourceTree = "<group>"; };
+		971368CAC7CCDCC93CD8ED42 /* ExtremeWeatherDashboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtremeWeatherDashboard.swift; sourceTree = "<group>"; };
+		9945CEFFF9E1B569C0EC75E5 /* TyphoonScenarioOutlookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TyphoonScenarioOutlookView.swift; sourceTree = "<group>"; };
+		9C49EB3103E96C00686DCB0B /* LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE.txt; sourceTree = "<group>"; };
+		9E98E6630A5CCCB7EE72E349 /* QualityReadiness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QualityReadiness.swift; sourceTree = "<group>"; };
+		9FBB4C5B67611C317CC5E90F /* TyphoonReliefMetalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TyphoonReliefMetalView.swift; sourceTree = "<group>"; };
+		A1D82D9EF95812988E9BB9FB /* Regional3DArcGISSceneViewUnavailable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regional3DArcGISSceneViewUnavailable.swift; sourceTree = "<group>"; };
+		A3777DB779E2754937281870 /* Typhoon3DReferenceEyewall.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Typhoon3DReferenceEyewall.png; sourceTree = "<group>"; };
+		A73EE7857F48E9E3AC5B6E4B /* SampleForecastTracks.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = SampleForecastTracks.json; sourceTree = "<group>"; };
+		A7C5528E51BEF571F9396DC8 /* TyphoonReliefSampleCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TyphoonReliefSampleCache.swift; sourceTree = "<group>"; };
+		A928A3088C0C9EEB2D26D499 /* HimawariRegionalObservationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HimawariRegionalObservationService.swift; sourceTree = "<group>"; };
+		AD65BA478542E9DF31058B59 /* XBandRadarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XBandRadarView.swift; sourceTree = "<group>"; };
+		B0610B2E2C958980CC66E800 /* WindFieldClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindFieldClient.swift; sourceTree = "<group>"; };
+		B1567C0D154FA51B085697BF /* ExtremeWeatherDashboardService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtremeWeatherDashboardService.swift; sourceTree = "<group>"; };
+		B27556DD2D45D731F06B0B01 /* SelfObservationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelfObservationView.swift; sourceTree = "<group>"; };
+		B5C402A71DC3F598F55C2D90 /* JTWCClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JTWCClient.swift; sourceTree = "<group>"; };
+		B6637751E65A43463976534E /* ModelGuidancePreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelGuidancePreset.swift; sourceTree = "<group>"; };
+		BA0654B91A97F28F312A0CFF /* TyphoonScenarioOutlook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TyphoonScenarioOutlook.swift; sourceTree = "<group>"; };
+		BC23A14A5E1629BDB60B83A7 /* NOTICE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = NOTICE.md; sourceTree = "<group>"; };
+		BD912F1FC6D06921626AF2D8 /* HimawariImageSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HimawariImageSource.swift; sourceTree = "<group>"; };
+		C01E3E4837316C353EF44171 /* TropicalGenesisAssessmentService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TropicalGenesisAssessmentService.swift; sourceTree = "<group>"; };
+		C15986672CDE2AD688417AE1 /* NCEPModelTrackClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NCEPModelTrackClient.swift; sourceTree = "<group>"; };
+		CA97B446354580CD22FF9DF2 /* Regional3DWeatherDemoScenarios.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regional3DWeatherDemoScenarios.swift; sourceTree = "<group>"; };
+		CB3596FBC4EAC65FAB8683D7 /* UnityProject */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = UnityProject; path = "../UnityWeatherPoC/Build/iOS/Unity-iPhone.xcodeproj"; sourceTree = "<group>"; };
+		CC8CB9B7DCDF6490C37F1876 /* ForecastTrackEndpointCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastTrackEndpointCatalog.swift; sourceTree = "<group>"; };
+		CCB5B86251A1ACCFF8C4F15A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		CCBE3D5EC2EB170B2095601A /* JTWCDevelopmentHistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JTWCDevelopmentHistoryStore.swift; sourceTree = "<group>"; };
+		CFE05D2F77DA17C4DCAB6330 /* ProfessionalForecastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfessionalForecastView.swift; sourceTree = "<group>"; };
+		D1C07C2BF579BA5F28C6CE28 /* Typhoon3DReferenceCloud.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Typhoon3DReferenceCloud.png; sourceTree = "<group>"; };
+		D239350F99D346033BEA59F1 /* Regional3DWeatherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regional3DWeatherView.swift; sourceTree = "<group>"; };
+		D4DFDC20A898D598F3F5127E /* ExtremeWeatherAEC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ExtremeWeatherAEC.h; sourceTree = "<group>"; };
+		D8E7B4045CA19AC68071FD44 /* AIFSOpenDataCloudService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIFSOpenDataCloudService.swift; sourceTree = "<group>"; };
+		DD497DFA93CC4765DF5D8E95 /* WindFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindFlowView.swift; sourceTree = "<group>"; };
+		E1448DC03DE7EAF168113466 /* CCSDSDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CCSDSDecoder.swift; sourceTree = "<group>"; };
+		E2EFFDB0D6F086C0B71C4A50 /* ExtremeWeather-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ExtremeWeather-Bridging-Header.h"; sourceTree = "<group>"; };
+		E9D1D8A2AB5B80800892C698 /* ProfessionalForecastService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfessionalForecastService.swift; sourceTree = "<group>"; };
+		EA205762DD5665D899732497 /* libaec.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = libaec.h; sourceTree = "<group>"; };
+		EAA4559C419E1B14A192B35B /* Regional3DMetalVolumeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regional3DMetalVolumeView.swift; sourceTree = "<group>"; };
+		EAA4D5EE53CB8C15EDF443E8 /* Regional3DAnalysisSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regional3DAnalysisSheets.swift; sourceTree = "<group>"; };
+		EE1B4E0A3305B0B0931DCE30 /* NOMADSGFSWindDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NOMADSGFSWindDecoder.swift; sourceTree = "<group>"; };
+		F41467E6878CAF60AD546B38 /* Typhoon3DReferenceShaded.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Typhoon3DReferenceShaded.png; sourceTree = "<group>"; };
+		F6558DB62096BF9A89739232 /* ForecastSpeechController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastSpeechController.swift; sourceTree = "<group>"; };
+		FA73FE966463AC4CE35FEFA0 /* NOMADSGFSWindRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NOMADSGFSWindRequest.swift; sourceTree = "<group>"; };
+		FC98F7676BF953A1ACD91996 /* WindParticleMetalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindParticleMetalView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1210E626E907B3EF5437E4DA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D7395C9079EB44299D20AEF /* ArcGIS in Frameworks */,
+				1D11761BCDCAD7B96901A91E /* UnityFramework.framework in Frameworks */,
+				C4D15CDBAD45E5EBAA2B791D /* Runtimecore.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		001B900E8C988049906468F9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				0843F086D399660B0AE139C1 /* AppView.swift */,
+				949580CB6D59EA4FBB3C34F9 /* ExtremeWeatherApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		0091223D47995D95C849551D /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				3DBBBEC49D06DB49172EF9CC /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		2754A4519C0AA4E9FD996096 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				021BB06C788AD686827B0F25 /* Runtimecore.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		344B2EC64957F8E3F355AC4A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8DE5F23004B2A71BD63C2CDB /* ExtremeWeather.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		383FF70DF324D397F644A408 /* ModelMaps */ = {
+			isa = PBXGroup;
+			children = (
+				5F1F685CDB1CC9A5F04B73A4 /* ModelMapsView.swift */,
+			);
+			path = ModelMaps;
+			sourceTree = "<group>";
+		};
+		3E6585091D51CA8E634976DA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				930B19BD2931D5AF6FAA4156 /* Info.plist */,
+				A73EE7857F48E9E3AC5B6E4B /* SampleForecastTracks.json */,
+				D1C07C2BF579BA5F28C6CE28 /* Typhoon3DReferenceCloud.png */,
+				A3777DB779E2754937281870 /* Typhoon3DReferenceEyewall.png */,
+				5E3D18157198B251E417343A /* Typhoon3DReferenceHeight.png */,
+				F41467E6878CAF60AD546B38 /* Typhoon3DReferenceShaded.png */,
+				80B51CE6479CF6F882C9F3BA /* Typhoon3DReferenceShield.png */,
+				0C3E3DB8DC4109C4E2507DA7 /* Typhoon3DReferenceSpiralBands.png */,
+				6B24090D6E55122D29172441 /* Typhoon3DReferenceZBufferHighview.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		47288F1DAAD72DC0B9CAB00E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D8E7B4045CA19AC68071FD44 /* AIFSOpenDataCloudService.swift */,
+				E1448DC03DE7EAF168113466 /* CCSDSDecoder.swift */,
+				68F262317B2018B018EDC8B3 /* DeviceObservationManager.swift */,
+				1EFA65782CA86625A62DFEC0 /* DevicePerformanceProfile.swift */,
+				2514EFA4C943B847B03A64A8 /* ECMWFOpenDataCloudService.swift */,
+				B1567C0D154FA51B085697BF /* ExtremeWeatherDashboardService.swift */,
+				7CD4DD1A473DE628FB0548B2 /* ExtremeWeatherNotificationEngine.swift */,
+				6C7775B5212FD843478EFB25 /* ExtremeWeatherNotificationScheduler.swift */,
+				0D5905CA001375BFFA2FAC90 /* ExtremeWeatherUnityBridge.h */,
+				35A42D79AF6A5A08F98F0950 /* ExtremeWeatherUnityBridge.mm */,
+				5391D37F47B973919604612A /* ForecastModelTrackClient.swift */,
+				0AF43C35466650BEFDA9F713 /* ForecastSlideVideoService.swift */,
+				F6558DB62096BF9A89739232 /* ForecastSpeechController.swift */,
+				CC8CB9B7DCDF6490C37F1876 /* ForecastTrackEndpointCatalog.swift */,
+				04A5165933DE217E9635D856 /* ForecastTrackStore.swift */,
+				BD912F1FC6D06921626AF2D8 /* HimawariImageSource.swift */,
+				A928A3088C0C9EEB2D26D499 /* HimawariRegionalObservationService.swift */,
+				921DF7BBEB825468C3490677 /* JMAClient.swift */,
+				B5C402A71DC3F598F55C2D90 /* JTWCClient.swift */,
+				CCBE3D5EC2EB170B2095601A /* JTWCDevelopmentHistoryStore.swift */,
+				8AA92953A99CC7ED7C21E27B /* LocationHazardForecastService.swift */,
+				4727CB1DF0AEA1FCDDC50216 /* MonitoringLocationStore.swift */,
+				C15986672CDE2AD688417AE1 /* NCEPModelTrackClient.swift */,
+				1123AA7D55AA934B608A7782 /* NOMADSGFSCloudService.swift */,
+				EE1B4E0A3305B0B0931DCE30 /* NOMADSGFSWindDecoder.swift */,
+				FA73FE966463AC4CE35FEFA0 /* NOMADSGFSWindRequest.swift */,
+				27DF4DC3301E137A9AF19CBD /* NOMADSGFSWindStore.swift */,
+				016B53E06A0DA08EC8C18E2C /* OpenAIWeatherAnalysisService.swift */,
+				E9D1D8A2AB5B80800892C698 /* ProfessionalForecastService.swift */,
+				1C0EC3364F8C100061E53676 /* QualityReadinessService.swift */,
+				39EFCDA63339C4325D2DB42C /* RegionalDecodedSeriesCache.swift */,
+				10B7E15B330A30DC795DB6B0 /* SelfObservationStore.swift */,
+				21653E48180C9AA7DFD74375 /* StormMonitoringMergeService.swift */,
+				C01E3E4837316C353EF44171 /* TropicalGenesisAssessmentService.swift */,
+				A7C5528E51BEF571F9396DC8 /* TyphoonReliefSampleCache.swift */,
+				839F99B655A6E093E70DCD34 /* TyphoonScenarioOutlookService.swift */,
+				90AB5B0ED43E775CB035ED18 /* WeatherAPIClient.swift */,
+				36568229ACB1DF50BDE6C23F /* WeatherDataTransport.swift */,
+				B0610B2E2C958980CC66E800 /* WindFieldClient.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		51DCB473EB5F267F275340E3 /* Briefing */ = {
+			isa = PBXGroup;
+			children = (
+				CFE05D2F77DA17C4DCAB6330 /* ProfessionalForecastView.swift */,
+			);
+			path = Briefing;
+			sourceTree = "<group>";
+		};
+		58CD22FFF80EB10503D4B08E /* libaec */ = {
+			isa = PBXGroup;
+			children = (
+				4DF14AFBDD53744C563D15E0 /* config.h */,
+				58FA25884755BB087B7FB85B /* decode.c */,
+				6B2AE59B9CAB95DA55E5D62F /* decode.h */,
+				479FF1D1B7338BE367B6E493 /* ExtremeWeatherAEC.c */,
+				D4DFDC20A898D598F3F5127E /* ExtremeWeatherAEC.h */,
+				EA205762DD5665D899732497 /* libaec.h */,
+				9C49EB3103E96C00686DCB0B /* LICENSE.txt */,
+				BC23A14A5E1629BDB60B83A7 /* NOTICE.md */,
+				8A3E09C7ABF10E399B483176 /* vector.c */,
+				0E23254E0E417A9B72FCB2A2 /* vector.h */,
+			);
+			path = libaec;
+			sourceTree = "<group>";
+		};
+		5ABA5273FD43BF83D1E2491A /* StormDetail */ = {
+			isa = PBXGroup;
+			children = (
+				93E0793AC5D06C66B1B2E983 /* StormDetailView.swift */,
+			);
+			path = StormDetail;
+			sourceTree = "<group>";
+		};
+		6E1CD57068053ECD58E4AC8E /* ExtremeWeather */ = {
+			isa = PBXGroup;
+			children = (
+				1C8862704690562EF4582B24 /* Assets.xcassets */,
+				E2EFFDB0D6F086C0B71C4A50 /* ExtremeWeather-Bridging-Header.h */,
+				001B900E8C988049906468F9 /* App */,
+				E51D521E7A4289479EABBD20 /* Features */,
+				F3448D9F14CBDE0374FF67F5 /* Models */,
+				3E6585091D51CA8E634976DA /* Resources */,
+				47288F1DAAD72DC0B9CAB00E /* Services */,
+				D862C36F1289B28A24B6A57D /* ThirdParty */,
+			);
+			path = ExtremeWeather;
+			sourceTree = "<group>";
+		};
+		6EF32519A88AC52F6154E679 /* Satellite */ = {
+			isa = PBXGroup;
+			children = (
+				6CD048B46820061DCF3905D2 /* SatelliteView.swift */,
+			);
+			path = Satellite;
+			sourceTree = "<group>";
+		};
+		6F906382EB244BBFC4BF840F /* TyphoonAnalysis */ = {
+			isa = PBXGroup;
+			children = (
+				4E476E65463435100C7712BA /* TyphoonAnalysisView.swift */,
+				4714AB0F4ECCB5C867063116 /* TyphoonRelief2DRenderer.swift */,
+				9FBB4C5B67611C317CC5E90F /* TyphoonReliefMetalView.swift */,
+				56815FEAB16E391F91B27F5B /* TyphoonReliefRealityKitView.swift */,
+				9945CEFFF9E1B569C0EC75E5 /* TyphoonScenarioOutlookView.swift */,
+			);
+			path = TyphoonAnalysis;
+			sourceTree = "<group>";
+		};
+		992C9E0AD13228BA603487BA = {
+			isa = PBXGroup;
+			children = (
+				6E1CD57068053ECD58E4AC8E /* ExtremeWeather */,
+				2754A4519C0AA4E9FD996096 /* Frameworks */,
+				344B2EC64957F8E3F355AC4A /* Products */,
+				AAA5CAB0947F157830477CF2 /* Projects */,
+			);
+			sourceTree = "<group>";
+		};
+		A71A37B2500DD66A25422474 /* Quality */ = {
+			isa = PBXGroup;
+			children = (
+				5BD1B88AF864E6BA8AEC0BEF /* QualityReadinessView.swift */,
+			);
+			path = Quality;
+			sourceTree = "<group>";
+		};
+		AAA5CAB0947F157830477CF2 /* Projects */ = {
+			isa = PBXGroup;
+			children = (
+				CB3596FBC4EAC65FAB8683D7 /* UnityProject */,
+			);
+			name = Projects;
+			sourceTree = "<group>";
+		};
+		B4D49BE20B0528D004285EFE /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				3EEFE965FCFC1F23C270486E /* ExtremeWeatherDashboardView.swift */,
+				CCB5B86251A1ACCFF8C4F15A /* HomeView.swift */,
+				2E843CE45C865CDF79270C1F /* StormMonitoringMapView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		C74A06269D1D507C672BB910 /* Wind */ = {
+			isa = PBXGroup;
+			children = (
+				DD497DFA93CC4765DF5D8E95 /* WindFlowView.swift */,
+				FC98F7676BF953A1ACD91996 /* WindParticleMetalView.swift */,
+			);
+			path = Wind;
+			sourceTree = "<group>";
+		};
+		D862C36F1289B28A24B6A57D /* ThirdParty */ = {
+			isa = PBXGroup;
+			children = (
+				58CD22FFF80EB10503D4B08E /* libaec */,
+			);
+			path = ThirdParty;
+			sourceTree = "<group>";
+		};
+		DF185AA98AAC6C003D149A93 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				35CF746D44098C217CDBDD65 /* UnityFramework.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E51D521E7A4289479EABBD20 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				FD7AA9247D71149A32DE31C3 /* Alerts */,
+				51DCB473EB5F267F275340E3 /* Briefing */,
+				EE0746D212E57E8D1CAE2361 /* ColdWave */,
+				B4D49BE20B0528D004285EFE /* Home */,
+				383FF70DF324D397F644A408 /* ModelMaps */,
+				F1768D0774EA51BB6BC788AF /* Observation */,
+				A71A37B2500DD66A25422474 /* Quality */,
+				E6FC0D7BBE9CD6BBCEA83DB1 /* Radar */,
+				F00491300AC248DAEB310333 /* Regional3D */,
+				6EF32519A88AC52F6154E679 /* Satellite */,
+				0091223D47995D95C849551D /* Settings */,
+				5ABA5273FD43BF83D1E2491A /* StormDetail */,
+				6F906382EB244BBFC4BF840F /* TyphoonAnalysis */,
+				C74A06269D1D507C672BB910 /* Wind */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		E6FC0D7BBE9CD6BBCEA83DB1 /* Radar */ = {
+			isa = PBXGroup;
+			children = (
+				AD65BA478542E9DF31058B59 /* XBandRadarView.swift */,
+			);
+			path = Radar;
+			sourceTree = "<group>";
+		};
+		EE0746D212E57E8D1CAE2361 /* ColdWave */ = {
+			isa = PBXGroup;
+			children = (
+				5ACD8F1FB8A370F11F654857 /* ColdWaveView.swift */,
+			);
+			path = ColdWave;
+			sourceTree = "<group>";
+		};
+		F00491300AC248DAEB310333 /* Regional3D */ = {
+			isa = PBXGroup;
+			children = (
+				EAA4D5EE53CB8C15EDF443E8 /* Regional3DAnalysisSheets.swift */,
+				5492E424E87230470E6BB941 /* Regional3DAppleMapView.swift */,
+				71180B0CE8F92FFC99713D61 /* Regional3DArcGISSceneView.swift */,
+				A1D82D9EF95812988E9BB9FB /* Regional3DArcGISSceneViewUnavailable.swift */,
+				78BA8586A7F744382DEDD6C3 /* Regional3DJMAWeatherChartStore.swift */,
+				EAA4559C419E1B14A192B35B /* Regional3DMetalVolumeView.swift */,
+				7DC45A2E03BF461BB98A54F6 /* Regional3DPhase4Support.swift */,
+				1D94CEE7EF22862D5C4DC3BF /* Regional3DRealityKitView.swift */,
+				062B6F8A5500E15161E9AC87 /* Regional3DSynopticOverlay.swift */,
+				587018DF63D60842580B7884 /* Regional3DTerrain.swift */,
+				CA97B446354580CD22FF9DF2 /* Regional3DWeatherDemoScenarios.swift */,
+				D239350F99D346033BEA59F1 /* Regional3DWeatherView.swift */,
+			);
+			path = Regional3D;
+			sourceTree = "<group>";
+		};
+		F1768D0774EA51BB6BC788AF /* Observation */ = {
+			isa = PBXGroup;
+			children = (
+				B27556DD2D45D731F06B0B01 /* SelfObservationView.swift */,
+			);
+			path = Observation;
+			sourceTree = "<group>";
+		};
+		F3448D9F14CBDE0374FF67F5 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1DDC7D9A1557371C62AC0159 /* AlertSignal.swift */,
+				971368CAC7CCDCC93CD8ED42 /* ExtremeWeatherDashboard.swift */,
+				557B290FB252C503F420A544 /* ForecastTrack.swift */,
+				B6637751E65A43463976534E /* ModelGuidancePreset.swift */,
+				4E1136C5B1454867F6E35DF9 /* ProfessionalForecast.swift */,
+				9E98E6630A5CCCB7EE72E349 /* QualityReadiness.swift */,
+				4C08FFCA221C898445E662A5 /* StormDetail.swift */,
+				9254D7483B86FDF61CB1EE25 /* StormMonitoringItem.swift */,
+				1B7D28137AC244442700BC6F /* StormSummary.swift */,
+				BA0654B91A97F28F312A0CFF /* TyphoonScenarioOutlook.swift */,
+				968E87ADC75D40261D533F63 /* WeatherDataSource.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FD7AA9247D71149A32DE31C3 /* Alerts */ = {
+			isa = PBXGroup;
+			children = (
+				88BA881437365915DAC20EAA /* AlertRulesView.swift */,
+			);
+			path = Alerts;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B9D107CF4712D64C43FD47F7 /* ExtremeWeather */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 60D61E9B891633AB7ECC4F56 /* Build configuration list for PBXNativeTarget "ExtremeWeather" */;
+			buildPhases = (
+				B8CD7922BB398A30ECBC1C87 /* Sources */,
+				C0D6DE781B252767AEE53824 /* Resources */,
+				1210E626E907B3EF5437E4DA /* Frameworks */,
+				9A4072C4CDF6D0F1F98B50F1 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C6356FC81949C3B9142CC0C3 /* PBXTargetDependency */,
+			);
+			name = ExtremeWeather;
+			packageProductDependencies = (
+				ADC55B49E1F6D0E52803F27E /* ArcGIS */,
+			);
+			productName = ExtremeWeather;
+			productReference = 8DE5F23004B2A71BD63C2CDB /* ExtremeWeather.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		519F045AAA20F09429BCA1E2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					B9D107CF4712D64C43FD47F7 = {
+						DevelopmentTeam = 4RVAYB6R59;
+					};
+				};
+			};
+			buildConfigurationList = D54D52F47A24DB832E75D701 /* Build configuration list for PBXProject "ExtremeWeatherDevice" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 992C9E0AD13228BA603487BA;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				541DAE2BC8F841CB272A38F7 /* XCRemoteSwiftPackageReference "arcgis-maps-sdk-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = DF185AA98AAC6C003D149A93 /* Products */;
+					ProjectRef = CB3596FBC4EAC65FAB8683D7 /* UnityProject */;
+				},
+			);
+			projectRoot = "";
+			targets = (
+				B9D107CF4712D64C43FD47F7 /* ExtremeWeather */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXReferenceProxy section */
+		35CF746D44098C217CDBDD65 /* UnityFramework.framework */ = {
+			isa = PBXReferenceProxy;
+			fileType = wrapper.framework;
+			path = UnityFramework.framework;
+			remoteRef = 0AF91E4F9AC15F8163B0B0C1 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXReferenceProxy section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C0D6DE781B252767AEE53824 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E082645DF84482DDE93084D /* Assets.xcassets in Resources */,
+				6BFB5891FC8B2A4214639692 /* LICENSE.txt in Resources */,
+				8AA12F957DBFBA76795286F7 /* NOTICE.md in Resources */,
+				0C6615D108BA76227920B4A8 /* SampleForecastTracks.json in Resources */,
+				7909500841DF2BBE5F2194D0 /* Typhoon3DReferenceCloud.png in Resources */,
+				544945B25A3B6A8A6373BED0 /* Typhoon3DReferenceEyewall.png in Resources */,
+				85D6DF8341323E7D5EDDA73F /* Typhoon3DReferenceHeight.png in Resources */,
+				79718D7BA791214136C2AAC5 /* Typhoon3DReferenceShaded.png in Resources */,
+				9B5DFB06F5FAFCF5EA0A6F40 /* Typhoon3DReferenceShield.png in Resources */,
+				26E8B05528CCD87E51A24012 /* Typhoon3DReferenceSpiralBands.png in Resources */,
+				A61D28FA6B3D62BF3DBA7BBC /* Typhoon3DReferenceZBufferHighview.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B8CD7922BB398A30ECBC1C87 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D22A1F213BE02BF983F41D8 /* AIFSOpenDataCloudService.swift in Sources */,
+				853E01F1945983B864E155BD /* AlertRulesView.swift in Sources */,
+				959E69BF5789EA81EABCF05E /* AlertSignal.swift in Sources */,
+				075F16E5CA2AED68B97AB149 /* AppView.swift in Sources */,
+				369E256566A995C53D32AD84 /* CCSDSDecoder.swift in Sources */,
+				CD96D54CA6C8403BA01E7E01 /* ColdWaveView.swift in Sources */,
+				C5BA82D78831B7D53FF7D833 /* DeviceObservationManager.swift in Sources */,
+				F884A7CADBEC4DDE695CAF07 /* DevicePerformanceProfile.swift in Sources */,
+				5FCECD57B9711F89E09D7BEF /* ECMWFOpenDataCloudService.swift in Sources */,
+				7F3B1F45D9AF4352D7760CE4 /* ExtremeWeatherAEC.c in Sources */,
+				E2B21D6B064BECAF90D8BC4E /* ExtremeWeatherApp.swift in Sources */,
+				ED3A25D5E195C79D9DBED68D /* ExtremeWeatherDashboard.swift in Sources */,
+				E941A8C3F1FB069C9588F6C2 /* ExtremeWeatherDashboardService.swift in Sources */,
+				E73D83FA226E48F8B8C9618D /* ExtremeWeatherDashboardView.swift in Sources */,
+				1FF2196F1EFD4AC748413FB6 /* ExtremeWeatherNotificationEngine.swift in Sources */,
+				80805E103B42FAA94E3BC0F3 /* ExtremeWeatherNotificationScheduler.swift in Sources */,
+				FF2B0CE422FC82EF8447FEC3 /* ExtremeWeatherUnityBridge.mm in Sources */,
+				9B8D5A236DA88FB828B3D251 /* ForecastModelTrackClient.swift in Sources */,
+				57360639E99F974B4ECFC623 /* ForecastSlideVideoService.swift in Sources */,
+				949263F71C560C47F97AEC9B /* ForecastSpeechController.swift in Sources */,
+				6D7028EF05EE9AE198B9F3A2 /* ForecastTrack.swift in Sources */,
+				7A32DE7DDF988C59F7C44290 /* ForecastTrackEndpointCatalog.swift in Sources */,
+				7978BCD576F999F79F49E18F /* ForecastTrackStore.swift in Sources */,
+				FEC8860B3E54884B3596DE79 /* HimawariImageSource.swift in Sources */,
+				FE15F302735802858CDEE10F /* HimawariRegionalObservationService.swift in Sources */,
+				6FB022B7F7FD749A30004EE2 /* HomeView.swift in Sources */,
+				718ACCC72E45545DB40C14F5 /* JMAClient.swift in Sources */,
+				EEAE76DA8E2E5C0806725CC6 /* JTWCClient.swift in Sources */,
+				E6F4EDF38B1DBA8CB2EEE403 /* JTWCDevelopmentHistoryStore.swift in Sources */,
+				E4A06F96C623AA857B9087FE /* LocationHazardForecastService.swift in Sources */,
+				EEBEFFD12937CC199DF4D5DB /* ModelGuidancePreset.swift in Sources */,
+				456C72613320EC4458013A68 /* ModelMapsView.swift in Sources */,
+				4AAC6EECB0062CB937886876 /* MonitoringLocationStore.swift in Sources */,
+				6AC9A103B0FA1366AAD7EB46 /* NCEPModelTrackClient.swift in Sources */,
+				78C6AFF26BB8262FA2A5CC6E /* NOMADSGFSCloudService.swift in Sources */,
+				BCC701D184C4682B2169201C /* NOMADSGFSWindDecoder.swift in Sources */,
+				3698D79DEE3F48C13AB05232 /* NOMADSGFSWindRequest.swift in Sources */,
+				CF3CEF4DCA8593F0FBC24ABD /* NOMADSGFSWindStore.swift in Sources */,
+				F54CDE01592E594F71E1AC37 /* OpenAIWeatherAnalysisService.swift in Sources */,
+				D4E4B9B87F2FA0781DB738BA /* ProfessionalForecast.swift in Sources */,
+				938FFE27F2C8754A6940BC4B /* ProfessionalForecastService.swift in Sources */,
+				B57BDD622E0D44CDFBE26409 /* ProfessionalForecastView.swift in Sources */,
+				BA0D08A266078FE7828564F9 /* QualityReadiness.swift in Sources */,
+				8D6567D910515781100FEAEB /* QualityReadinessService.swift in Sources */,
+				AD964110195505C7F328BC12 /* QualityReadinessView.swift in Sources */,
+				471BA4D2228839F08FB8F366 /* Regional3DAnalysisSheets.swift in Sources */,
+				D2C7D1352C243A8C2F8BDA73 /* Regional3DAppleMapView.swift in Sources */,
+				99DA465D12FF09E86B9B87E3 /* Regional3DArcGISSceneView.swift in Sources */,
+				977A13D04C8840979C497F7B /* Regional3DArcGISSceneViewUnavailable.swift in Sources */,
+				DFE7AC0D70E4346980C3BF7B /* Regional3DJMAWeatherChartStore.swift in Sources */,
+				1CDD0249078199FD981E4273 /* Regional3DMetalVolumeView.swift in Sources */,
+				962CB4548E5ABC6613969166 /* Regional3DPhase4Support.swift in Sources */,
+				5B8103F9E616E6795AE21BEC /* Regional3DRealityKitView.swift in Sources */,
+				163651237D35DE9A16F6C9EE /* Regional3DSynopticOverlay.swift in Sources */,
+				FBA463CA5FEE6A73B73A16CE /* Regional3DTerrain.swift in Sources */,
+				2B1290BF5C512521C6C39B4C /* Regional3DWeatherDemoScenarios.swift in Sources */,
+				BB2B3061DBBF43158A0977EB /* Regional3DWeatherView.swift in Sources */,
+				A70CD3B1208C764AF3129DA4 /* RegionalDecodedSeriesCache.swift in Sources */,
+				27EE83D08EEE5043FC00C7A8 /* SatelliteView.swift in Sources */,
+				7A758CFFD9EDDE3A2CE5BE86 /* SelfObservationStore.swift in Sources */,
+				DC61B1AC7A432D29916D4A79 /* SelfObservationView.swift in Sources */,
+				BDD6141C9FD23C4BFDEE9108 /* SettingsView.swift in Sources */,
+				9ABA164E204FF061D81B8599 /* StormDetail.swift in Sources */,
+				14F383ABE322916EB61C3164 /* StormDetailView.swift in Sources */,
+				1023A9EA4685E4322A3D5DAD /* StormMonitoringItem.swift in Sources */,
+				0BEF2348961B746378C79CAF /* StormMonitoringMapView.swift in Sources */,
+				84E3FD03958E7F906AB47F8F /* StormMonitoringMergeService.swift in Sources */,
+				65A8139AFBDB13BBEA84AB07 /* StormSummary.swift in Sources */,
+				5B09D2279629BE2620D10E1D /* TropicalGenesisAssessmentService.swift in Sources */,
+				56CC315D6782CBB479DD7CA0 /* TyphoonAnalysisView.swift in Sources */,
+				E61DF8083B3276E86EF046FD /* TyphoonRelief2DRenderer.swift in Sources */,
+				2189F7B4F34B8368876B8B84 /* TyphoonReliefMetalView.swift in Sources */,
+				DAA364AC0A8975156ECCE5EE /* TyphoonReliefRealityKitView.swift in Sources */,
+				AA55C99873154E4EC5237EF6 /* TyphoonReliefSampleCache.swift in Sources */,
+				1292AA83711C9AF276F9A7FF /* TyphoonScenarioOutlook.swift in Sources */,
+				0BB435255F479EFC5E771F66 /* TyphoonScenarioOutlookService.swift in Sources */,
+				8689ABA7395275446EB183CA /* TyphoonScenarioOutlookView.swift in Sources */,
+				BC14C0BC6E85B3B9AC9B4902 /* WeatherAPIClient.swift in Sources */,
+				20F75CA85B224398015BF237 /* WeatherDataSource.swift in Sources */,
+				D0E00C355D424AB897F305CE /* WeatherDataTransport.swift in Sources */,
+				C36FB5BF4613D7F221D983DB /* WindFieldClient.swift in Sources */,
+				CD96CD3141EC384EE490483C /* WindFlowView.swift in Sources */,
+				0C46AF175F6C37DCB2DB32D5 /* WindParticleMetalView.swift in Sources */,
+				6D538D702A220DD8A37B29B7 /* XBandRadarView.swift in Sources */,
+				F1DF0A05492D7722FFE4ED05 /* decode.c in Sources */,
+				D4A8E6A70FBD3D41B3CBA0F6 /* vector.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C6356FC81949C3B9142CC0C3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = UnityFramework;
+			targetProxy = 2088095452CB62DD2F2D0872 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		29FEED12159547566F9A07B0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"../UnityWeatherPoC/Build/iOS/Frameworks/com.esri.arcgis-maps-sdk/Binaries/iOS\"",
+				);
+				INFOPLIST_FILE = ExtremeWeather/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				OTHER_LDFLAGS = "$(inherited) -ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.freebse.ExtremeWeather;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "ExtremeWeather/ExtremeWeather-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4FCD2444E05EE7BF9CF4D03F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 4RVAYB6R59;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		727AE226720F94A13DB624EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4RVAYB6R59;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		BA73315C0A45DCBC2586ED3D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"../UnityWeatherPoC/Build/iOS/Frameworks/com.esri.arcgis-maps-sdk/Binaries/iOS\"",
+				);
+				INFOPLIST_FILE = ExtremeWeather/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				OTHER_LDFLAGS = "$(inherited) -ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.freebse.ExtremeWeather;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "ExtremeWeather/ExtremeWeather-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		60D61E9B891633AB7ECC4F56 /* Build configuration list for PBXNativeTarget "ExtremeWeather" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				29FEED12159547566F9A07B0 /* Debug */,
+				BA73315C0A45DCBC2586ED3D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D54D52F47A24DB832E75D701 /* Build configuration list for PBXProject "ExtremeWeatherDevice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				727AE226720F94A13DB624EA /* Debug */,
+				4FCD2444E05EE7BF9CF4D03F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		541DAE2BC8F841CB272A38F7 /* XCRemoteSwiftPackageReference "arcgis-maps-sdk-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Esri/arcgis-maps-sdk-swift";
+			requirement = {
+				kind = exactVersion;
+				version = 200.8.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		ADC55B49E1F6D0E52803F27E /* ArcGIS */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 541DAE2BC8F841CB272A38F7 /* XCRemoteSwiftPackageReference "arcgis-maps-sdk-swift" */;
+			productName = ArcGIS;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 519F045AAA20F09429BCA1E2 /* Project object */;
+}
